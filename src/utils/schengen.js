@@ -1,0 +1,38 @@
+const SCHENGEN_PREFIXES = [
+  "EB",
+  "ED",
+  "EE",
+  "EF",
+  "EH",
+  "EI",
+  "EK",
+  "EL",
+  "EN",
+  "EP",
+  "ES",
+  "EV",
+  "EY",
+  "LA",
+  "LB",
+  "LC",
+  "LD",
+  "LE",
+  "LF",
+  "LG",
+  "LH",
+  "LI",
+  "LJ",
+  "LK",
+  "LL",
+  "LM",
+  "LO",
+  "LP",
+  "LQ",
+  "LR",
+  "LS",
+  "LT",
+];
+
+export function isSchengenAirport(code = "") {
+  return SCHENGEN_PREFIXES.some((prefix) => code.startsWith(prefix));
+}

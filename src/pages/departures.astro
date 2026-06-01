@@ -1,0 +1,16 @@
+---
+import DepartureTable from "../components/flights/DepartureTable.jsx";
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Salidas">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Operacion</p>
+      <h1>Salidas</h1>
+      <p class="lead">Vuelos de salida con destino, hora y puerta asignada.</p>
+    </div>
+  </section>
+
+  <DepartureTable client:load />
+</MainLayout>

@@ -1,0 +1,16 @@
+---
+import StatisticsDashboard from "../components/charts/StatisticsDashboard.jsx";
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Estadisticas">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Resumen</p>
+      <h1>Estadisticas</h1>
+      <p class="lead">Indicadores calculados en el navegador desde los datos locales.</p>
+    </div>
+  </section>
+
+  <StatisticsDashboard client:load />
+</MainLayout>

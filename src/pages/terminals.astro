@@ -1,0 +1,16 @@
+---
+import TerminalView from "../components/terminals/TerminalView.jsx";
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Terminales">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Infraestructura</p>
+      <h1>Terminales y puertas</h1>
+      <p class="lead">Estructura de areas de embarque para LEBL.</p>
+    </div>
+  </section>
+
+  <TerminalView client:load />
+</MainLayout>

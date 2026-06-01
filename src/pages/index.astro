@@ -1,0 +1,35 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Panel">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Barcelona-El Prat</p>
+      <h1>Panel operativo LEBL</h1>
+      <p class="lead">
+        Consulta vuelos, aeropuertos, terminales, puertas y mapa con datos locales
+        servidos desde Astro e interfaces interactivas en JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <section class="grid grid-3">
+    <a class="card route-card" href="/arrivals">
+      <span class="tag success">Llegadas</span>
+      <strong>Ver llegadas</strong>
+      <p class="lead">Origen, hora, aerolinea y puerta asignada.</p>
+    </a>
+    <a class="card route-card" href="/departures">
+      <span class="tag warning">Salidas</span>
+      <strong>Ver salidas</strong>
+      <p class="lead">Destino, hora, aerolinea y terminal operativa.</p>
+    </a>
+    <a class="card route-card" href="/map">
+      <span class="tag">Mapa</span>
+      <strong>Explorar red</strong>
+      <p class="lead">Aeropuertos conectados sobre OpenStreetMap.</p>
+    </a>
+  </section>
+
+</MainLayout>

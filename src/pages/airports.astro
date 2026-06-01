@@ -1,0 +1,17 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import AirportTable from "../components/airports/AirportTable.jsx";
+---
+
+<MainLayout title="Aeropuertos">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Red</p>
+      <h1>Aeropuertos</h1>
+      <p class="lead">Listado de aeropuertos disponibles en los datos locales.</p>
+    </div>
+  </section>
+
+  <AirportTable client:load />
+
+</MainLayout>

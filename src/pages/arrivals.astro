@@ -1,0 +1,16 @@
+---
+import ArrivalTable from "../components/flights/ArrivalTable.jsx";
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Llegadas">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Operacion</p>
+      <h1>Llegadas</h1>
+      <p class="lead">Vuelos de entrada con origen, hora y puerta asignada.</p>
+    </div>
+  </section>
+
+  <ArrivalTable client:load />
+</MainLayout>

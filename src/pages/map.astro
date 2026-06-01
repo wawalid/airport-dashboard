@@ -1,0 +1,16 @@
+---
+import AirportMap from "../components/map/AirportMap.jsx";
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Mapa">
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">Mapa</p>
+      <h1>Red de aeropuertos</h1>
+      <p class="lead">Vista interactiva de los aeropuertos cargados desde Airports.txt.</p>
+    </div>
+  </section>
+
+  <AirportMap client:only="react" />
+</MainLayout>
